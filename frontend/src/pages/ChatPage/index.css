@@ -1,0 +1,54 @@
+.chat-page {
+  display: flex;
+  height: 100vh;
+  background: #f5f5f5;
+}
+
+.sidebar {
+  width: 280px;
+  border-right: 1px solid #e8e8e8;
+  background: #fafafa;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.settings-content {
+  padding: 16px 0;
+}
+
+.setting-item {
+  margin-bottom: 24px;
+}
+
+.setting-item label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.setting-value {
+  display: block;
+  text-align: center;
+  color: #666;
+  margin-top: 4px;
+}
+
+.setting-info {
+  margin-top: 32px;
+  padding: 12px;
+  background: #f0f7ff;
+  border-radius: 8px;
+}
+
+.setting-info p {
+  margin: 0;
+  color: #666;
+  font-size: 13px;
+}

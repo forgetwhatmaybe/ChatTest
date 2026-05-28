@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/api/health.ts","./src/pages/healthpage.tsx"],"version":"5.8.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/health.ts","./src/api/mock/chat.ts","./src/components/chatpanel/index.tsx","./src/components/messagebubble/index.tsx","./src/components/messageinput/index.tsx","./src/components/sessionlist/index.tsx","./src/pages/healthpage.tsx","./src/pages/chatpage/index.tsx","./src/stores/chatstore.ts","./src/stores/sessionstore.ts","./src/stores/settingsstore.ts","./src/types/chat.ts"],"version":"5.8.3"}

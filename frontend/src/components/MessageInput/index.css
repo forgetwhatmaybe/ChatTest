@@ -1,0 +1,31 @@
+.message-input {
+  padding: 16px;
+  border-top: 1px solid #e8e8e8;
+  background: #fff;
+}
+
+.input-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.thinking-label {
+  font-size: 13px;
+  color: #666;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.input-row .ant-input-textarea {
+  flex: 1;
+}
+
+.input-row .ant-btn {
+  height: 40px;
+}

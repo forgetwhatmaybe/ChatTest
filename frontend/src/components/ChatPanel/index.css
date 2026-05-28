@@ -1,0 +1,60 @@
+.chat-panel {
+  flex: 1;
+  overflow-y: auto;
+  background: #fff;
+}
+
+.welcome-container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-text {
+  text-align: center;
+}
+
+.welcome-text h2 {
+  margin: 16px 0 8px;
+  font-size: 24px;
+  color: #1677ff;
+}
+
+.welcome-text p {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.welcome-tips {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+
+.tip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.tip-icon {
+  font-size: 20px;
+}
+
+.messages-container {
+  padding: 16px;
+}
+
+.loading-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  color: #666;
+  font-size: 14px;
+}

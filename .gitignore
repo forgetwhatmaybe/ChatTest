@@ -7,4 +7,6 @@ data/
 uploads/
 dist/
 *.db
+mcp.json
+*/mcp.json
 .DS_Store
